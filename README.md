@@ -1,7 +1,7 @@
 # KR-41A Koshchei-II
 
 A stealth air-superiority fighter for **Nuclear Option 0.35**, rank 3, flown by PALA and open to both sides.
-**The aircraft and its paint are the work of GryphusOne.** This mod cuts the model into working parts and puts it in the game.
+Aircraft model by **GryphusOne**. Liveries by **[GrabowMar](https://github.com/GrabowMar)**.
 
 ## What it needs
 
@@ -31,13 +31,18 @@ To remove it, delete the folder.
 
 ## Paint
 
+Liveries by **[GrabowMar](https://github.com/GrabowMar)**.
+
 - **PALA**: graphite in splinters, crimson fin bands.
 - **BDF**: two sea greys, navy, white and green fin bands.
-- **Original**: GryphusOne's own blue, grey and black with his Indian Air Force marks. Either side can fly it.
+- **Original**: blue, grey and black with Indian Air Force marks. Either side can fly it.
 
 ## Credits
 
-Model and paint: **GryphusOne**. The engine, landing gear, seat, cockpit and missiles are the game's own, taken from the installed game when it starts; none of them is in this download.
+- **Model**: GryphusOne
+- **Liveries**: [GrabowMar](https://github.com/GrabowMar)
+
+The engine, landing gear, seat, cockpit and missiles are the game's own, taken from the installed game when it starts; none of them is in this download.
 
 ## Release & Verification
 
